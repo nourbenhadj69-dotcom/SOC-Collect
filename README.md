@@ -1,2 +1,2 @@
 #  Gate-Auth
-Sécurité (supervision, SOC)
+(contrôle d'accès) 
